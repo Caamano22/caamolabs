@@ -6,7 +6,7 @@ const PROJECTS = [
     url: "https://geddit.ca",
     domain: "geddit.ca",
     description:
-      "Canada-wide tenancy Q&A: renters and landlords ask, and get clear, sourced answers.",
+      "Practical help for everyday problems in BC — home and property, auto, consumer, work and renting. Free to start, with a personalized plan for $15.",
   },
   {
     name: "AskEmAll",

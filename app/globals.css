@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@theme {
+  /* Caamo Labs — warm cream, terracotta and dark terra. Friendly,
+     minimal, professional; palette drawn from the Bubble Flask logo
+     (cream #F5E6D3, terracotta #B8634F, dark terra #A05238). */
+  --color-cream: #faf3e7;
+  --color-cream-deep: #f5e6d3;
+  --color-terra: #b8634f;
+  --color-terra-dark: #a05238;
+  --color-terra-soft: #f7e8dd;
+  --color-ink: #37302a;
+  --color-muted: #7c7163;
+  --color-line: #ebdcc4;
+  --color-card: #fffdf8;
+  --font-sans: var(--font-dm-sans), ui-sans-serif, system-ui, -apple-system,
+    "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-display: var(--font-fraunces), Georgia, "Times New Roman", serif;
+}
+
+body {
+  background: var(--color-cream);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+}

@@ -17,7 +17,7 @@ const dmSans = DM_Sans({
 
 const TITLE = "Caamo Labs — small web tools, built in Vancouver";
 const DESCRIPTION =
-  "Caamo Labs is a one-person web studio in Vancouver, BC, building small tools that answer big everyday questions. The studio behind Geddit, AskEmAll, RentalRights and StrataRights.";
+  "Caamo Labs is a Vancouver-based web studio building small tools that answer big everyday questions. The studio behind Geddit, AskEmAll, RentalRights and StrataRights.";
 
 export const metadata: Metadata = {
   title: TITLE,

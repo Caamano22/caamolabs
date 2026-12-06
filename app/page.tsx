@@ -48,7 +48,7 @@ export default function Home() {
           Caamo Labs
         </h1>
         <p className="mt-5 max-w-2xl text-xl leading-relaxed text-ink/85">
-          A one-person web studio in Vancouver, BC, building small tools that
+          We&rsquo;re a Vancouver-based team building small tools that
           answer big everyday questions.
         </p>
         <p className="mt-3 max-w-2xl text-base leading-relaxed text-muted">
@@ -110,11 +110,12 @@ export default function Home() {
           About the lab
         </h2>
         <p className="mt-4 max-w-2xl text-base leading-relaxed text-ink/85">
-          Caamo Labs is independent: designed, built and run by one person in
-          Vancouver, British Columbia. Every project starts the same way —
-          a question people keep asking that deserves a plainer answer — and
-          stays free to use wherever it can. New tools are added as
-          they&rsquo;re ready. There&rsquo;s always something else in the lab.
+          Caamo Labs is an independent web studio based in Vancouver,
+          British Columbia. Our team designs, builds and runs every project
+          in-house. Each one starts the same way — a question people keep
+          asking that deserves a plainer answer — and stays free to use
+          wherever it can. New tools are added as they&rsquo;re ready.
+          There&rsquo;s always something else in the lab.
         </p>
       </section>
     </div>

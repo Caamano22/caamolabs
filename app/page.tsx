@@ -44,7 +44,7 @@ export default function Home() {
           priority
           className="h-20 w-20 rounded-3xl shadow-sm sm:h-24 sm:w-24"
         />
-        <h1 className="mt-8 font-display text-5xl font-semibold tracking-tight text-ink sm:text-6xl">
+        <h1 className="mt-8 font-logo text-5xl font-medium uppercase tracking-[0.14em] text-ink sm:text-6xl">
           Caamo Labs
         </h1>
         <p className="mt-5 max-w-2xl text-xl leading-relaxed text-ink/85">
@@ -111,11 +111,10 @@ export default function Home() {
         </h2>
         <p className="mt-4 max-w-2xl text-base leading-relaxed text-ink/85">
           Caamo Labs is an independent web studio based in Vancouver,
-          British Columbia. Our team designs, builds and runs every project
-          in-house. Each one starts the same way — a question people keep
-          asking that deserves a plainer answer — and stays free to use
-          wherever it can. New tools are added as they&rsquo;re ready.
-          There&rsquo;s always something else in the lab.
+          British Columbia. Our team&rsquo;s focus is creating websites that
+          answer questions about everyday problems, clearly and in plain
+          language. Every project is designed, built and maintained by our
+          team, and new tools are added as they are ready.
         </p>
       </section>
     </div>

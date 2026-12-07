@@ -15,6 +15,16 @@ export function Footer() {
           Caamo Labs is the studio behind Geddit, AskEmAll, RentalRights and
           StrataRights.
         </p>
+        <p className="mt-6 text-sm">
+          <a
+            href="https://www.youtube.com/@CaamoLabs"
+            target="_blank"
+            rel="noreferrer"
+            className="text-cream/90 underline decoration-cream/40 underline-offset-4 hover:text-cream hover:decoration-cream"
+          >
+            Watch our short how-to videos on YouTube
+          </a>
+        </p>
         <p className="mt-8 border-t border-cream/25 pt-5 text-sm text-cream/80">
           © 2026 Caamo Labs · Vancouver, British Columbia
         </p>

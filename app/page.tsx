@@ -44,7 +44,7 @@ export default function Home() {
           priority
           className="h-20 w-20 rounded-3xl shadow-sm sm:h-24 sm:w-24"
         />
-        <h1 className="mt-8 font-logo text-5xl font-medium uppercase tracking-[0.14em] text-ink sm:text-6xl">
+        <h1 className="mt-8 font-logo text-5xl font-normal uppercase tracking-[0.14em] text-ink sm:text-6xl">
           Caamo Labs
         </h1>
         <p className="mt-5 max-w-2xl text-xl leading-relaxed text-ink/85">

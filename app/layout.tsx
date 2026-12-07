@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Fraunces, DM_Sans, Josefin_Sans } from "next/font/google";
+import { Fraunces, DM_Sans, Marcellus } from "next/font/google";
 import { Analytics } from "@vercel/analytics/next";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
@@ -15,9 +15,10 @@ const dmSans = DM_Sans({
   subsets: ["latin"],
 });
 
-const josefinSans = Josefin_Sans({
-  variable: "--font-josefin",
+const marcellus = Marcellus({
+  variable: "--font-marcellus",
   subsets: ["latin"],
+  weight: "400",
 });
 
 const TITLE = "Caamo Labs — small web tools, built in Vancouver";
@@ -49,7 +50,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body
-        className={`${fraunces.variable} ${dmSans.variable} ${josefinSans.variable} antialiased`}
+        className={`${fraunces.variable} ${dmSans.variable} ${marcellus.variable} antialiased`}
       >
         <Header />
         <main>{children}</main>

@@ -30,6 +30,14 @@ export function Header() {
               {item.label}
             </Link>
           ))}
+          <a
+            href="https://www.youtube.com/@CaamoLabs"
+            target="_blank"
+            rel="noreferrer"
+            className="rounded-full px-3 py-2 text-sm font-semibold text-ink/80 hover:bg-terra-soft hover:text-terra-dark"
+          >
+            YouTube ↗
+          </a>
         </nav>
       </div>
     </header>

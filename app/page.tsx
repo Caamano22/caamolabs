@@ -36,6 +36,13 @@ const PROJECTS = [
     description:
       "Plain-language travel tools for Canadians: flight compensation and baggage checkers, passport timing, country advisory guides and a lost-passport emergency checklist.",
   },
+  {
+    name: "Eatsicle",
+    url: "https://www.eatsicle.com",
+    domain: "eatsicle.com",
+    description:
+      "The dish everyone's actually there for: the signature dish to order at every Vancouver restaurant, with prices, budget picks and dietary notes.",
+  },
 ];
 
 export default function Home() {
@@ -66,8 +73,8 @@ export default function Home() {
           answer big everyday questions.
         </p>
         <p className="mt-3 max-w-2xl text-base leading-relaxed text-muted">
-          The studio behind Geddit, AskEmAll, RentalRights, StrataRights and
-          TravelRights.
+          The studio behind Geddit, AskEmAll, RentalRights, StrataRights,
+          TravelRights and Eatsicle.
         </p>
         <a
           href="#projects"
@@ -84,7 +91,7 @@ export default function Home() {
             Projects
           </h2>
           <p className="mt-2 max-w-2xl text-base leading-relaxed text-muted">
-            Five small sites, each built around one job: turning a confusing
+            Six small sites, each built around one job: turning a confusing
             question into a clear next step.
           </p>
           <div className="mt-10 grid gap-5 sm:grid-cols-2">

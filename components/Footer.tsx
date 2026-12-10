@@ -13,7 +13,7 @@ export function Footer() {
         />
         <p className="mt-6 max-w-xl text-[15px] leading-relaxed text-cream/90">
           Caamo Labs is the studio behind Geddit, AskEmAll, RentalRights,
-          StrataRights and TravelRights.
+          StrataRights, TravelRights and Eatsicle.
         </p>
         <p className="mt-6 text-sm">
           <a

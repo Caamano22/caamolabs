@@ -3,6 +3,8 @@ import Image from "next/image";
 const PROJECTS = [
   {
     name: "Geddit",
+    logo: "/projects/geddit.svg",
+    logoHasTile: false,
     url: "https://geddit.ca",
     domain: "geddit.ca",
     description:
@@ -10,6 +12,8 @@ const PROJECTS = [
   },
   {
     name: "AskEmAll",
+    logo: "/projects/askemall.svg",
+    logoHasTile: true,
     url: "https://askemall.com",
     domain: "askemall.com",
     description:
@@ -17,6 +21,8 @@ const PROJECTS = [
   },
   {
     name: "RentalRights",
+    logo: "/projects/rentalrights.svg",
+    logoHasTile: true,
     url: "https://rentalrights.ca",
     domain: "rentalrights.ca",
     description:
@@ -24,6 +30,8 @@ const PROJECTS = [
   },
   {
     name: "StrataRights",
+    logo: "/projects/stratarights.svg",
+    logoHasTile: false,
     url: "https://stratarights.ca",
     domain: "stratarights.ca",
     description:
@@ -31,6 +39,8 @@ const PROJECTS = [
   },
   {
     name: "TravelRights",
+    logo: "/projects/travelrights.svg",
+    logoHasTile: true,
     url: "https://www.travelrights.ca",
     domain: "travelrights.ca",
     description:
@@ -38,6 +48,8 @@ const PROJECTS = [
   },
   {
     name: "Eatsicle",
+    logo: "/projects/eatsicle.svg",
+    logoHasTile: false,
     url: "https://www.eatsicle.com",
     domain: "eatsicle.com",
     description:
@@ -103,9 +115,23 @@ export default function Home() {
                 rel="noreferrer"
                 className="group flex flex-col rounded-2xl border border-line bg-card p-6 shadow-sm transition hover:-translate-y-0.5 hover:border-terra/50 hover:shadow-md"
               >
-                <span className="flex items-baseline justify-between gap-3">
-                  <span className="font-display text-2xl font-semibold text-ink group-hover:text-terra-dark">
-                    {project.name}
+                <span className="flex items-center justify-between gap-3">
+                  <span className="flex min-w-0 items-center gap-3">
+                    <span className="flex h-11 w-11 shrink-0 items-center justify-center overflow-hidden rounded-xl border border-line bg-cream">
+                      <Image
+                        src={project.logo}
+                        alt=""
+                        width={44}
+                        height={44}
+                        unoptimized
+                        className={
+                          project.logoHasTile ? "h-full w-full" : "h-9 w-9"
+                        }
+                      />
+                    </span>
+                    <span className="font-display text-2xl font-semibold text-ink group-hover:text-terra-dark">
+                      {project.name}
+                    </span>
                   </span>
                   <span
                     aria-hidden="true"

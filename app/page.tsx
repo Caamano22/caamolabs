@@ -1,11 +1,16 @@
+import type { Metadata } from "next";
 import Image from "next/image";
+
+export const metadata: Metadata = {
+  alternates: { canonical: "/" },
+};
 
 const PROJECTS = [
   {
     name: "Geddit",
     logo: "/projects/geddit.svg",
     logoHasTile: false,
-    url: "https://geddit.ca",
+    url: "https://www.geddit.ca",
     domain: "geddit.ca",
     description:
       "Practical help for everyday problems in BC — home and property, auto, consumer, work and renting. Free to start, with a personalized plan for $15.",
@@ -23,7 +28,7 @@ const PROJECTS = [
     name: "RentalRights",
     logo: "/projects/rentalrights.svg",
     logoHasTile: true,
-    url: "https://rentalrights.ca",
+    url: "https://www.rentalrights.ca",
     domain: "rentalrights.ca",
     description:
       "Plain-language tenancy tools for BC and Ontario: rights checker, rent-increase calculator, letter generators.",
@@ -32,7 +37,7 @@ const PROJECTS = [
     name: "StrataRights",
     logo: "/projects/stratarights.svg",
     logoHasTile: false,
-    url: "https://stratarights.ca",
+    url: "https://www.stratarights.ca",
     domain: "stratarights.ca",
     description:
       "Plain-language strata and condo tools for BC and Ontario: checkers, calculators and guides.",

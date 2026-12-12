@@ -17,14 +17,12 @@ const dmSans = DM_Sans({
 
 const TITLE = "Caamo Labs — small web tools, built in Vancouver";
 const DESCRIPTION =
-  "Caamo Labs is a Vancouver-based web studio building small tools that answer big everyday questions. The studio behind Geddit, AskEmAll, RentalRights and StrataRights.";
+  "Caamo Labs is a Vancouver-based team building small tools that answer big everyday questions — Geddit, AskEmAll, RentalRights, StrataRights, TravelRights and Eatsicle.";
 
 export const metadata: Metadata = {
   title: TITLE,
   description: DESCRIPTION,
-  metadataBase: new URL(
-    process.env.NEXT_PUBLIC_SITE_URL ?? "https://caamolabs.com",
-  ),
+  metadataBase: new URL("https://www.caamolabs.com"),
   icons: {
     icon: "/logo-icon.webp",
     apple: "/logo-icon.webp",
